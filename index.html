@@ -1,0 +1,51 @@
+<h1>Hospital Management System</h1>
+
+<!-- Patient Form -->
+<div class="container">
+    <h2>Add Patient</h2>
+
+    <input type="text" id="name" placeholder="Patient Name">
+    <input type="number" id="age" placeholder="Age">
+    <input type="text" id="gender" placeholder="Gender">
+    <input type="text" id="disease" placeholder="Disease">
+
+    <button onclick="addPatient()">
+        Add Patient
+    </button>
+</div>
+
+<!-- Patient Table -->
+<table id="patientTable">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Disease</th>
+    </tr>
+</table>
+
+<hr>
+
+<!-- Appointment Form -->
+<div class="container">
+    <h2>Book Appointment</h2>
+
+    <input type="text" id="patientName" placeholder="Patient Name">
+    <input type="text" id="doctorName" placeholder="Doctor Name">
+    <input type="date" id="date">
+    <input type="time" id="time">
+
+    <button onclick="bookAppointment()">
+        Book Appointment
+    </button>
+</div>
+
+<!-- Appointment Table -->
+<table id="appointmentTable">
+    <tr>
+        <th>Patient</th>
+        <th>Doctor</th>
+        <th>Date</th>
+        <th>Time</th>
+    </tr>
+</table>
